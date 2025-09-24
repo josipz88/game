@@ -45,8 +45,9 @@ function game () {
     }, boxes.length * 1000 + 2000);
 }
 
-game();
 
-start.addEventListener('click', function restart () {
-    game();
-});
+const startButton = document.getElementById('start');
+ startButton.addEventListener('click', function () {
+        startButton.style.display = 'none';
+        game();
+ });
